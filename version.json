@@ -1,0 +1,10 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apk": "PulsoDrez-1.2.0.apk",
+  "sha256": "6652d21146a546767a4c50d31583d0e396d9454c70f04335bdd682eac6529452",
+  "novedades": [
+    "Toma las piezas con el dedo y suéltalas en su casilla",
+    "Las próximas versiones se instalan desde la propia app"
+  ]
+}
