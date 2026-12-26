@@ -1,9 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "apk": "PulsoDrez-1.3.1.apk",
-  "sha256": "9721e7247363baf3d3f59e9d58f889ab21578c41473f01315e4b63b08791a689",
+  "versionCode": 6,
+  "versionName": "1.4.0",
+  "apk": "PulsoDrez-1.4.0.apk",
+  "sha256": "4591ae16ea7b8c3d18e1bc9402a90391bc8c45e1c1f6a44d75215f4c2d864164",
   "novedades": [
-    "Botón para ver u ocultar la contraseña"
+    "Juega en línea: invita a jugadores conectados",
+    "Salas abiertas o privadas con código",
+    "Partidas con reloj, tablas, revancha y reconexión"
   ]
 }
