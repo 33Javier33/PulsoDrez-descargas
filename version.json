@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.1",
-  "apk": "PulsoDrez-1.4.1.apk",
-  "sha256": "898f403105a81b94f16c3351178e308fe0a95a991955f9caec8f0e9a3dd1af06",
+  "versionCode": 8,
+  "versionName": "1.4.2",
+  "apk": "PulsoDrez-1.4.2.apk",
+  "sha256": "2ba21a5b4f5b6c2bd969f129c2b763fbd701255dfec7b52f410698d5bc91329b",
   "novedades": [
-    "Dos jugadores en el mismo teléfono, con el tablero al centro",
-    "Botones con íconos nuevos en toda la app"
+    "Chat con tu rival en las partidas en línea",
+    "Las partidas en línea gastan menos datos"
   ]
 }
