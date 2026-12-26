@@ -1,10 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.2",
-  "apk": "PulsoDrez-1.4.2.apk",
-  "sha256": "2ba21a5b4f5b6c2bd969f129c2b763fbd701255dfec7b52f410698d5bc91329b",
+  "versionCode": 9,
+  "versionName": "1.5.0",
+  "apk": "PulsoDrez-1.5.0.apk",
+  "sha256": "046a0906df564cfc351539aa94c307ee35e1f7dd116d31089c0ab646d155e6d6",
   "novedades": [
-    "Chat con tu rival en las partidas en línea",
-    "Las partidas en línea gastan menos datos"
+    "Torneos Arena y Suizo, en la app o en tablero real",
+    "Árbitro: pone y corrige los puntajes de cada mesa",
+    "Clasificación con rachas o Buchholz e historial"
   ]
 }
