@@ -1,11 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apk": "PulsoDrez-1.3.0.apk",
-  "sha256": "3b589e5733f1b8f008b222d2eaf180427330f6c42eff3c7727df5a262f5a95c9",
+  "versionCode": 5,
+  "versionName": "1.3.1",
+  "apk": "PulsoDrez-1.3.1.apk",
+  "sha256": "9721e7247363baf3d3f59e9d58f889ab21578c41473f01315e4b63b08791a689",
   "novedades": [
-    "Cursos por nivel de Elo, con ejercicios y pruebas para subir de nivel",
-    "Curso del Sistema Londres en ocho lecciones con voz",
-    "Pantalla de cuenta para las futuras partidas y torneos"
+    "Botón para ver u ocultar la contraseña"
   ]
 }
