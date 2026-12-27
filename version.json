@@ -1,10 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5.1",
-  "apk": "PulsoDrez-1.5.1.apk",
-  "sha256": "ff9fe18ac01b49dc7e8db7a55510d742d99d2f9373c1896af1692e6416e3d27f",
+  "versionCode": 11,
+  "versionName": "1.6.0",
+  "apk": "PulsoDrez-1.6.0.apk",
+  "sha256": "9035467d6ba3319a11abeb0151af46aa94c0f494883b40331a84fc7e32e18f45",
   "novedades": [
-    "El canal de YouTube se abre en PulsoMusic o PulsoLink",
-    "Si no están instaladas, se abre en YouTube o en tu navegador"
+    "El entrenador explica por qué una jugada no se puede hacer",
+    "Voz nueva, mucho más clara",
+    "7 formas y 12 colores de piezas para elegir en Opciones"
   ]
 }
