@@ -1,11 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.5.0",
-  "apk": "PulsoDrez-1.5.0.apk",
-  "sha256": "046a0906df564cfc351539aa94c307ee35e1f7dd116d31089c0ab646d155e6d6",
+  "versionCode": 10,
+  "versionName": "1.5.1",
+  "apk": "PulsoDrez-1.5.1.apk",
+  "sha256": "ff9fe18ac01b49dc7e8db7a55510d742d99d2f9373c1896af1692e6416e3d27f",
   "novedades": [
-    "Torneos Arena y Suizo, en la app o en tablero real",
-    "Árbitro: pone y corrige los puntajes de cada mesa",
-    "Clasificación con rachas o Buchholz e historial"
+    "El canal de YouTube se abre en PulsoMusic o PulsoLink",
+    "Si no están instaladas, se abre en YouTube o en tu navegador"
   ]
 }
