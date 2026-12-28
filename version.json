@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.6.0",
-  "apk": "PulsoDrez-1.6.0.apk",
-  "sha256": "9035467d6ba3319a11abeb0151af46aa94c0f494883b40331a84fc7e32e18f45",
+  "versionCode": 12,
+  "versionName": "1.7.0",
+  "apk": "PulsoDrez-1.7.0.apk",
+  "sha256": "5bc4dd520cffa032a9e68f66a68e5c4f8403ae666bf6353ffe87b07421ce9015",
   "novedades": [
-    "El entrenador explica por qué una jugada no se puede hacer",
-    "Voz nueva, mucho más clara",
-    "7 formas y 12 colores de piezas para elegir en Opciones"
+    "Al terminar una partida puedes ver la repetición completa",
+    "Funciona contra la máquina, en línea, en torneos y con dos jugadores",
+    "Tus últimas 30 partidas quedan en Opciones, Repeticiones"
   ]
 }
