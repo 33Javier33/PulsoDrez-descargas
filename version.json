@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.0",
-  "apk": "PulsoDrez-1.7.0.apk",
-  "sha256": "5bc4dd520cffa032a9e68f66a68e5c4f8403ae666bf6353ffe87b07421ce9015",
+  "versionCode": 13,
+  "versionName": "1.8.0",
+  "apk": "PulsoDrez-1.8.0.apk",
+  "sha256": "af5d68e5787ac2826cb453180a82984952443e6130f9d2ccae876c54667b21b3",
   "novedades": [
-    "Al terminar una partida puedes ver la repetición completa",
-    "Funciona contra la máquina, en línea, en torneos y con dos jugadores",
-    "Tus últimas 30 partidas quedan en Opciones, Repeticiones"
+    "Palabras del ajedrez: 57 términos explicados con tablero y voz",
+    "El rey ahogado: por qué ocurre, cómo evitarlo y cómo aprovecharlo",
+    "Toca ¿Qué es? cuando salga jaque, jaque mate o tablas"
   ]
 }
