@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.8.0",
-  "apk": "PulsoDrez-1.8.0.apk",
-  "sha256": "af5d68e5787ac2826cb453180a82984952443e6130f9d2ccae876c54667b21b3",
+  "versionCode": 14,
+  "versionName": "1.9.0",
+  "apk": "PulsoDrez-1.9.0.apk",
+  "sha256": "dcd63b72630430f21c26bac6b468a6cf61094993d5047df896669ed5d4c351d3",
   "novedades": [
-    "Palabras del ajedrez: 57 términos explicados con tablero y voz",
-    "El rey ahogado: por qué ocurre, cómo evitarlo y cómo aprovecharlo",
-    "Toca ¿Qué es? cuando salga jaque, jaque mate o tablas"
+    "Ranking de jugadores: míralo en Opciones, también sin cuenta",
+    "Cada partida en línea o de torneo suma o resta puntos",
+    "Al terminar ves cuántos puntos ganaste y tu lugar"
   ]
 }
