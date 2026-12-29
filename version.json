@@ -1,12 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "1.13.0",
-  "apk": "PulsoDrez-1.13.0.apk",
-  "sha256": "24b65222233d8755e26ce7cd36c5af4f3176aed6cec7e3983e79bd52a4a2f283",
+  "versionCode": 21,
+  "versionName": "1.14.0",
+  "apk": "PulsoDrez-1.14.0.apk",
+  "sha256": "e871107bd696f636633e79819bc31e774d1f65f056e2029a3a17c99d19804d05",
   "novedades": [
-    "Aprender renovado: mapa del curso por capítulos y cada lección sigue donde quedó",
-    "Practicar: táctica, aperturas, finales y repaso de tus errores",
-    "Retos diarios con racha e insignias",
-    "Ajustes y estadísticas en un solo lugar"
+    "Nueva pantalla de inicio de PulsoDrez, con el pulso animado"
   ]
 }
