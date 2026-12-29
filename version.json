@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "1.10.1",
-  "apk": "PulsoDrez-1.10.1.apk",
-  "sha256": "81fa83390cdf7e19f987ca74a1f6dfbb5433ff8400652b70f2c703fe4cbbcc1b",
+  "versionCode": 17,
+  "versionName": "1.11.0",
+  "apk": "PulsoDrez-1.11.0.apk",
+  "sha256": "4a9cb2638f269d958fb22ef7ef3f2eabcb907b065bb56c760abf5f980e5cc33e",
   "novedades": [
-    "Los avisos de invitaciones, respuestas y repeticiones llegan al instante, aunque la app esté cerrada",
-    "En Jugar en línea ves si tu teléfono ya los recibe al instante",
-    "La app pesa menos"
+    "El tablero ya no se mueve al revisar jugadas pasadas: los mensajes tienen su propio espacio",
+    "Invitar a un jugador muestra a todos los que existen en PulsoDrez, con buscador y su información de juego",
+    "Códigos QR para invitar a una partida, a un torneo o a jugar contigo, y lector de QR dentro de la app"
   ]
 }
