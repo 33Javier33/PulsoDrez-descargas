@@ -1,11 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "1.9.0",
-  "apk": "PulsoDrez-1.9.0.apk",
-  "sha256": "dcd63b72630430f21c26bac6b468a6cf61094993d5047df896669ed5d4c351d3",
+  "versionCode": 15,
+  "versionName": "1.10.0",
+  "apk": "PulsoDrez-1.10.0.apk",
+  "sha256": "dcdae8be8888d42ce8b24b239a90c8b93a4c0e1798153e5fe5e7516de1a7ca78",
   "novedades": [
-    "Ranking de jugadores: míralo en Opciones, también sin cuenta",
-    "Cada partida en línea o de torneo suma o resta puntos",
-    "Al terminar ves cuántos puntos ganaste y tu lugar"
+    "Invita a cualquier jugador por su apodo: tiene 24 horas para aceptar, rechazar o proponer otro ritmo",
+    "Avisos en el teléfono cuando te invitan, te responden o un rival entra a jugar. Actívalos en Jugar en línea",
+    "Envía una repetición a otro jugador o compártela con un código",
+    "Mira las últimas partidas de cualquier jugador desde el ranking"
   ]
 }
