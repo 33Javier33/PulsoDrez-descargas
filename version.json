@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.11.1",
-  "apk": "PulsoDrez-1.11.1.apk",
-  "sha256": "7da82b83831bee7446f70e1ae381fdd691843400166782eabb0c9af119f60030",
+  "versionCode": 19,
+  "versionName": "1.12.0",
+  "apk": "PulsoDrez-1.12.0.apk",
+  "sha256": "2937532948660dc8ed516b061e08ab0d8f12116e658b81340f44f6a265a5a1cf",
   "novedades": [
-    "Repeticiones muestra a los jugadores y las partidas en línea de todos, sin tener que escribir el apodo",
-    "Las repeticiones están agrupadas por fecha, también las tuyas"
+    "Accesos directos bajo el tablero: En línea, Ranking, Repeticiones, tu cuenta, 2 jugadores, Deshacer y Girar",
+    "Se acomodan al tamaño de tu pantalla y se pueden ocultar en Opciones"
   ]
 }
