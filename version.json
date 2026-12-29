@@ -1,12 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "1.10.0",
-  "apk": "PulsoDrez-1.10.0.apk",
-  "sha256": "dcdae8be8888d42ce8b24b239a90c8b93a4c0e1798153e5fe5e7516de1a7ca78",
+  "versionCode": 16,
+  "versionName": "1.10.1",
+  "apk": "PulsoDrez-1.10.1.apk",
+  "sha256": "81fa83390cdf7e19f987ca74a1f6dfbb5433ff8400652b70f2c703fe4cbbcc1b",
   "novedades": [
-    "Invita a cualquier jugador por su apodo: tiene 24 horas para aceptar, rechazar o proponer otro ritmo",
-    "Avisos en el teléfono cuando te invitan, te responden o un rival entra a jugar. Actívalos en Jugar en línea",
-    "Envía una repetición a otro jugador o compártela con un código",
-    "Mira las últimas partidas de cualquier jugador desde el ranking"
+    "Los avisos de invitaciones, respuestas y repeticiones llegan al instante, aunque la app esté cerrada",
+    "En Jugar en línea ves si tu teléfono ya los recibe al instante",
+    "La app pesa menos"
   ]
 }
