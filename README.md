@@ -1,7 +1,7 @@
 # PulsoDrez
 Descargas de PulsoDrez, un juego de ajedrez para Android de **Carlos P. Nauto Interactive**.
 
-### [Descargar PulsoDrez 1.12.0](https://raw.githubusercontent.com/33Javier33/PulsoDrez-descargas/main/PulsoDrez-1.12.0.apk)
+### [Descargar PulsoDrez 1.13.0](https://raw.githubusercontent.com/33Javier33/PulsoDrez-descargas/main/PulsoDrez-1.13.0.apk)
 
 La app lee `version.json` para avisar cuando hay una versión nueva. Para instalarla por primera vez, usa el enlace de arriba y abre el archivo en tu teléfono (Android 7.0 o superior).
 

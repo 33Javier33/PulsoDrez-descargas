@@ -1,10 +1,12 @@
 {
-  "versionCode": 19,
-  "versionName": "1.12.0",
-  "apk": "PulsoDrez-1.12.0.apk",
-  "sha256": "2937532948660dc8ed516b061e08ab0d8f12116e658b81340f44f6a265a5a1cf",
+  "versionCode": 20,
+  "versionName": "1.13.0",
+  "apk": "PulsoDrez-1.13.0.apk",
+  "sha256": "24b65222233d8755e26ce7cd36c5af4f3176aed6cec7e3983e79bd52a4a2f283",
   "novedades": [
-    "Accesos directos bajo el tablero: En línea, Ranking, Repeticiones, tu cuenta, 2 jugadores, Deshacer y Girar",
-    "Se acomodan al tamaño de tu pantalla y se pueden ocultar en Opciones"
+    "Aprender renovado: mapa del curso por capítulos y cada lección sigue donde quedó",
+    "Practicar: táctica, aperturas, finales y repaso de tus errores",
+    "Retos diarios con racha e insignias",
+    "Ajustes y estadísticas en un solo lugar"
   ]
 }
