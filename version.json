@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.14.0",
-  "apk": "PulsoDrez-1.14.0.apk",
-  "sha256": "e871107bd696f636633e79819bc31e774d1f65f056e2029a3a17c99d19804d05",
+  "versionCode": 22,
+  "versionName": "1.15.0",
+  "apk": "PulsoDrez-1.15.0.apk",
+  "sha256": "7183551d2297072bbd9fea93d59c69f05d69aaeb35e21175ed24b388071bfedf",
   "novedades": [
-    "Nueva pantalla de inicio de PulsoDrez, con el pulso animado"
+    "Comparte PulsoDrez con un QR o un enlace que la descarga: Opciones → Compartir PulsoDrez"
   ]
 }
