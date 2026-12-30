@@ -1,9 +1,12 @@
 {
-  "versionCode": 25,
-  "versionName": "1.18.0",
-  "apk": "PulsoDrez-1.18.0.apk",
-  "sha256": "c7f7b630c14dd03431f323d1e28eed3e9cb5ebacc8475bd4388104321bd59d7a",
+  "versionCode": 26,
+  "versionName": "1.19.0",
+  "apk": "PulsoDrez-1.19.0.apk",
+  "sha256": "687b3166877a5c3fabf1b70540636612f1a4b97a76f0cbe72376906bcea85e45",
   "novedades": [
-    "Tu partida contra la máquina se guarda sola: si cierras la app, al volver sigue donde la dejaste"
+    "Juegos clásicos: Shogi (ajedrez japonés), Othello (Reversi) y Damas clásicas o internacionales",
+    "Cada juego empieza con una animación y te pregunta si necesitas la explicación, paso a paso y con voz",
+    "Juega contra la máquina en tres niveles o con otra persona en el mismo teléfono",
+    "Cada partida se guarda sola para continuarla después"
   ]
 }
