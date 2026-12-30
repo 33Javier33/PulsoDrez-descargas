@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "1.16.0",
-  "apk": "PulsoDrez-1.16.0.apk",
-  "sha256": "0b29216dd3b3d98f5b16bf324eb23dcd0ac0d6796b2914aff22d59830cdca2b4",
+  "versionCode": 24,
+  "versionName": "1.17.0",
+  "apk": "PulsoDrez-1.17.0.apk",
+  "sha256": "19f366db2a9baeb5e5ed07a3a52030ce2e4b3e482d954109f9f6b1bedfaf48af",
   "novedades": [
-    "Envía una repetición eligiendo al jugador de la lista, sin escribir su apodo",
-    "Amigos: toca la estrella de un jugador y lo tendrás siempre primero para invitarlo o enviarle partidas",
-    "Desde la ficha de un jugador puedes enviarle una de tus partidas"
+    "Contra la máquina también hay empate por falta de material, triple repetición y 50 jugadas",
+    "Al terminar una partida, ¿Por qué? muestra en tu propio tablero por qué fue mate o empate, y qué jugada ganaba",
+    "Corregido: la máquina podía jugar dos veces al pulsar Nueva, o borrar jugadas al revisar el historial"
   ]
 }
