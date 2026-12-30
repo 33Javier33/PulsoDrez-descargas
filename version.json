@@ -1,11 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.17.0",
-  "apk": "PulsoDrez-1.17.0.apk",
-  "sha256": "19f366db2a9baeb5e5ed07a3a52030ce2e4b3e482d954109f9f6b1bedfaf48af",
+  "versionCode": 25,
+  "versionName": "1.18.0",
+  "apk": "PulsoDrez-1.18.0.apk",
+  "sha256": "c7f7b630c14dd03431f323d1e28eed3e9cb5ebacc8475bd4388104321bd59d7a",
   "novedades": [
-    "Contra la máquina también hay empate por falta de material, triple repetición y 50 jugadas",
-    "Al terminar una partida, ¿Por qué? muestra en tu propio tablero por qué fue mate o empate, y qué jugada ganaba",
-    "Corregido: la máquina podía jugar dos veces al pulsar Nueva, o borrar jugadas al revisar el historial"
+    "Tu partida contra la máquina se guarda sola: si cierras la app, al volver sigue donde la dejaste"
   ]
 }
