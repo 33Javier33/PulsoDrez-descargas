@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "1.20.0",
-  "apk": "PulsoDrez-1.20.0.apk",
-  "sha256": "b178403b6fe50267ae2d9365aa6d7cc186eeff5574571cb04742e8ff1c50c6a8",
+  "versionCode": 28,
+  "versionName": "1.20.1",
+  "apk": "PulsoDrez-1.20.1.apk",
+  "sha256": "88207cae3cfa24a03722d8de032f8635cc8bebf5619e9e49559a942223311cf6",
   "novedades": [
     "El entrenador ahora te guía mientras juegas Shogi, Othello y Damas contra la máquina",
     "Avisa si una jugada deja una pieza en peligro y te señala cuál es",
