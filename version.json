@@ -1,9 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "1.15.0",
-  "apk": "PulsoDrez-1.15.0.apk",
-  "sha256": "7183551d2297072bbd9fea93d59c69f05d69aaeb35e21175ed24b388071bfedf",
+  "versionCode": 23,
+  "versionName": "1.16.0",
+  "apk": "PulsoDrez-1.16.0.apk",
+  "sha256": "0b29216dd3b3d98f5b16bf324eb23dcd0ac0d6796b2914aff22d59830cdca2b4",
   "novedades": [
-    "Comparte PulsoDrez con un QR o un enlace que la descarga: Opciones → Compartir PulsoDrez"
+    "Envía una repetición eligiendo al jugador de la lista, sin escribir su apodo",
+    "Amigos: toca la estrella de un jugador y lo tendrás siempre primero para invitarlo o enviarle partidas",
+    "Desde la ficha de un jugador puedes enviarle una de tus partidas"
   ]
 }
